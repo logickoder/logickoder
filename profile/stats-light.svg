@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Jeffery Orazulike&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 79, Total Commits  (last year) : 3185, Total PRs: 437, Total Issues: 670, Contributed to (last year): 25</desc>
+        <desc id="descId">Total Stars Earned: 79, Total Commits  (last year) : 3186, Total PRs: 437, Total Issues: 670, Contributed to (last year): 25</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 35.17845822626971;
+        stroke-dashoffset: 35.17844127313565;
       }
     }
   
