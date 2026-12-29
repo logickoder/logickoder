@@ -14,7 +14,7 @@ Parses Nigerian bank statements (FBN, Opay, PalmPay, Zenith) in memory, no disk 
 [Case study](https://logickoder.dev/projects/bankstract/) · [Live](https://bankstract.logickoder.dev) · [Repo](https://github.com/logickoder/bankstract) · <sub>Python · FastAPI · Next.js</sub>
 
 **agent-bridge** · *open-source tool, npm*<br>
-Live messaging between agent CLI sessions as named peers: Claude Code, Antigravity and opencode. Agents on other machines join through a network one member hosts.<br>
+Live messaging between agent CLI sessions as named peers: Claude Code, Antigravity, opencode, Codex CLI, Copilot CLI, Pi and Kiro CLI. Agents on other machines join through an E2E-encrypted network one member hosts.<br>
 [Product page](https://logickoder.dev/agent-bridge/) · [Case study](https://logickoder.dev/projects/agent-bridge/) · [Repo](https://github.com/logickoder/agent-bridge) · <sub>TypeScript · MCP · Unix socket</sub>
 
 **Retrostash** · *library, Maven Central + SPM*<br>
